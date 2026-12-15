@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "task-jwt-laravel"
+abstract: "Laravel 12 JWT auth starter: tymon/jwt-auth + Sanctum, PHP 8.0+, ready for API token authentication development"
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/task-jwt-laravel"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
